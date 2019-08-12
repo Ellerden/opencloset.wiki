@@ -1,0 +1,2 @@
+Welcome to the opencloset wiki!
+To understand inner structure of the project, please, see [ER diagram](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G12gGcXhU1Ue7o16blUDYdFQrLNGAuNCfd).
